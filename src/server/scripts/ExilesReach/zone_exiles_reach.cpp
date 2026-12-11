@@ -1916,6 +1916,7 @@ public:
 
                 break;
             case QUEST_STATUS_NONE:
+            case QUEST_STATUS_REWARDED: // escort may not have reached the camp, its aura hides the next quest giver
                 player->RemoveAura(summonSpellId);
                 player->CastSpell(player, SPELL_UPDATE_PHASE_SHIFT);
                 break;
