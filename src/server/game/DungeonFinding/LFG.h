@@ -31,7 +31,9 @@ enum LFGEnum
 {
     LFG_TANKS_NEEDED                             = 1,
     LFG_HEALERS_NEEDED                           = 1,
-    LFG_DPS_NEEDED                               = 3
+    LFG_DPS_NEEDED                               = 3,
+
+    LFG_DUNGEON_DARKMAUL_CITADEL                 = 2043  // npcs fill the group, starts with any number of players
 };
 
 enum LfgRoles

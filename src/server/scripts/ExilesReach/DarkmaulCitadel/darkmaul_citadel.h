@@ -31,7 +31,9 @@ enum DarkmaulCitadelDataTypes
     DATA_TUNK     = 0,
     DATA_RAVNYR   = 1,
 
-    DATA_GORGROTH
+    DATA_GORGROTH,
+    DATA_BREKA,
+    DATA_SHUJA
 };
 
 enum DarkmaulCitadelCreatureIds
@@ -39,7 +41,18 @@ enum DarkmaulCitadelCreatureIds
     // Bosses
     BOSS_TUNK     = 157300,
     BOSS_GORGROTH = 156814,
-    BOSS_RAVNYR   = 156501
+    BOSS_RAVNYR   = 156501,
+
+    // Shadowy Door ritual
+    NPC_DARKMAUL_SHADOWCALLER = 156821,
+    NPC_SHADOWY_ORB           = 156828,
+
+    // Kalecgos after he was freed
+    NPC_KALECGOS_FREED        = 244341,
+
+    // Companions of horde players
+    NPC_BREKA_GRIMAXE         = 167663,
+    NPC_SHUJA_GRIMAXE         = 167664
 };
 
 enum DarkmaulCitadelGameObjectIds
